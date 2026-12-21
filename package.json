@@ -1,5 +1,19 @@
 {
- "name":"healthy-chef","private":true,
- "scripts":{"build":"node images.cjs && node build.cjs","test":"node test.cjs"},
- "devDependencies":{"tailwindcss":"4.3.5","jsdom":"26.1.0","sharp":"^0.34.3","playwright":"^1.55.0","gsap":"3.13.0"}
+  "name": "healthy-chef",
+  "private": true,
+  "scripts": {
+    "build": "node images.cjs && node react-build.cjs",
+    "test": "node test.cjs && node standalone-test.cjs && node motion-test.cjs"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@babel/plugin-transform-react-jsx": "7.29.7",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "scheduler": "0.28.0"
+  }
 }
