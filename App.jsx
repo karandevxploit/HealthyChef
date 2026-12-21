@@ -56,16 +56,8 @@ function Bag({cart,setCart,close}){
  <button type="button" id="back" onClick={()=>setCheckout(false)}>Edit bag</button><p>Your details will be shared with Healthy Chef (+91 9911666326) when you send the message.</p></form></dialog>
 }
 function App(){
- const [motion,setMotion]=useState(()=>{
- try{const saved=localStorage.getItem('hc.motion');if(saved)return saved==='on'}catch{}
- return !!window.chefMotionDemo||!matchMedia('(prefers-reduced-motion: reduce)').matches
- })
- function toggleMotion(){
- try{localStorage.setItem('hc.motion',motion?'off':'on')}catch{}
- setMotion(!motion)
- }
  const [cart,setCart]=useState(readCart),[bag,setBag]=useState(false),[open,setOpen]=useState(false),[hash,setHash]=useState(location.hash)
- const [notice,notify]=useState(null),[replay,setReplay]=useState(0)
+ const [notice,notify]=useState(null)
  const menu=single?hash.startsWith('#menu'):location.pathname.endsWith('/menu.html')
  const count=Object.values(cart).reduce((x,y)=>x+y,0)
  useEffect(()=>{try{localStorage.setItem(key,JSON.stringify(cart))}catch{}},[cart])
@@ -82,15 +74,12 @@ function App(){
  if(!menu&&['#about','#contact','#home'].includes(hash))$(hash)?.scrollIntoView({behavior:'smooth'})
  else scrollTo({top:0,behavior:'instant'})
  },[hash,menu])
- useLayoutEffect(()=>animatePage(menu,motion),[menu,replay,motion])
+ useLayoutEffect(()=>animatePage(menu,true),[menu])
  function add(id,n){setCart(c=>({...c,[id]:(c[id]||0)+n}));notify({text:items.find(i=>i.id===id).name+' added to your bag.'})}
  return <><Header count={count} show={()=>{setOpen(false);setBag(true)}} open={open} setOpen={setOpen}/>
  {menu?<Menu key={hash} add={add}/>:<Homepage add={add}/>}
  <Footer/>
- {!menu&&<div className="motion-tools">
- <button aria-pressed={motion} onClick={toggleMotion}>{motion?'Ⅱ Pause':'▶ Play motion'}</button>
- {motion&&<button id="replay" aria-label="Replay animation" onClick={()=>{scrollTo({top:0,behavior:'instant'});setReplay(n=>n+1)}}>↻ Replay</button>}
- </div>}
+
  {bag&&<Bag cart={cart} setCart={setCart} close={()=>setBag(false)}/>}
  {notice&&<aside role="status" id="toast">{notice.text}</aside>}</>
 }

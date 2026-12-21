@@ -3,9 +3,6 @@ const fs=require('fs'),path=require('path')
 const read=f=>fs.readFileSync(f,'utf8')
 const css=read('base.css')+`
 #root{overflow-x:clip}
-.motion-tools{position:fixed;bottom:14px;right:12px;z-index:38;display:flex;align-items:center;color:white;background:#173d2b;border-radius:32px;box-shadow:0 3px 16px #173d2b35}
-.motion-tools button{padding:11px 14px;font:600 13px Arial}
-.motion-tools button+button{border-left:1px solid #ffffff50}
 @keyframes chefDrift{0%{translate:-5px -10px;rotate:-5deg}50%{translate:10px 14px;rotate:7deg}100%{translate:-5px -10px;rotate:-5deg}}
 @keyframes chefBowl{0%,100%{translate:0 -7px;rotate:-5deg}50%{translate:0 9px;rotate:5deg}}
 html[data-motion=on] [data-parallax-layer]{animation:chefDrift 5.4s ease-in-out infinite!important}
@@ -35,7 +32,7 @@ const images={}
 for(const file of fs.readdirSync('dist/images').filter(f=>f.endsWith('-840.webp')))images[file.split('-840')[0]]='data:image/webp;base64,'+fs.readFileSync('dist/images/'+file).toString('base64')
 const standalone=html.replace(/<link href="https:\/\/fonts[^>]*>/g,'').replace('<link rel="stylesheet" href="site.css">',()=>'<style>'+css+'</style>').replace('<script src="app.js"></script>',()=>'<script>window.chefPhotos='+JSON.stringify(images)+';'+app.replace(/<\/script/gi,'<\\/script')+'</script>')
 fs.writeFileSync('HealthyChef.html',standalone)
-fs.writeFileSync('HealthyChef-Motion.html',standalone.replace('window.chefPhotos=', 'window.chefMotionDemo=true;window.chefPhotos='))
+fs.writeFileSync('HealthyChef-Motion.html',standalone)
 fs.writeFileSync('dist/app.js',app)
 fs.writeFileSync('dist/site.css',css)
 fs.writeFileSync('dist/index.html',html)
