@@ -1,0 +1,122 @@
+[
+  {
+    "id": "grilled-chicken-breast-meal",
+    "name": "Grilled Chicken Breast Meal",
+    "category": "High Protein Meals",
+    "description": "Herb-marinated chicken breast grilled to perfection with roasted seasonal vegetables and quinoa.",
+    "price": 429,
+    "image": "01-5",
+    "vegetarian": false,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "lean-chicken-quinoa-bowl",
+    "name": "Lean Chicken Quinoa Bowl",
+    "category": "Power Bowls",
+    "description": "Tender lean chicken over tri-color quinoa, cucumber ribbons, cherry tomatoes, and citrus dressing.",
+    "price": 399,
+    "image": "01-6",
+    "vegetarian": false,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "avocado-paneer-nourish-bowl",
+    "name": "Avocado Paneer Nourish Bowl",
+    "category": "Power Bowls",
+    "description": "Char-grilled paneer, creamy avocado fan, roasted sweet potato, and fresh baby greens.",
+    "price": 459,
+    "image": "01-13",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "grilled-cottage-cheese-meal",
+    "name": "Grilled Cottage Cheese Meal",
+    "category": "High Protein Meals",
+    "description": "Seared cottage cheese steaks with herb chimichurri and sauteed bell peppers.",
+    "price": 439,
+    "image": "01-14",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "jumbo-meal",
+    "name": "Jumbo Meal",
+    "category": "High Protein Meals",
+    "description": "Double grilled chicken breast, sweet potato mash, steamed broccoli, and fresh greens.",
+    "price": 569,
+    "image": "01-15",
+    "vegetarian": false,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "avocado-toast",
+    "name": "Avocado Toast",
+    "category": "Breakfast",
+    "description": "Artisanal sourdough topped with smashed avocado, poached egg, and toasted sesame seeds.",
+    "price": 379,
+    "image": "01-16",
+    "vegetarian": false,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "hummus-harvest-bowl",
+    "name": "Hummus Harvest Bowl",
+    "category": "Power Bowls",
+    "description": "Creamy whipped hummus, roasted chickpeas, charred zucchini, and warm pita.",
+    "price": 399,
+    "image": "01-17",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "garden-crunch-organic-salad",
+    "name": "Garden Crunch Organic Salad",
+    "category": "Salads",
+    "description": "Crisp arugula, toasted walnuts, pomegranate, and house citrus vinaigrette.",
+    "price": 329,
+    "image": "02-8",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "green-vitality-smoothie",
+    "name": "Green Vitality Smoothie",
+    "category": "Beverages",
+    "description": "Baby spinach, avocado, green apple, fresh mint, and chia seeds blended cold.",
+    "price": 249,
+    "image": "02-9",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  },
+  {
+    "id": "mediterranean-power-bowl",
+    "name": "Mediterranean Power Bowl",
+    "category": "Power Bowls",
+    "description": "Herb falafel, feta, cucumber, kalamata olives, quinoa, and lemon tahini drizzle.",
+    "price": 399,
+    "image": "01-18",
+    "vegetarian": true,
+    "protein": null,
+    "calories": null,
+    "available": true
+  }
+]

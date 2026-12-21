@@ -1,0 +1,493 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Food Menu — Healthy Chef | Janakpuri, New Delhi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#173D2B',
+        'fresh-lime-green': '#A7C957',
+        'warm-ivory': '#F8F5EC',
+        'organic-sand': '#D9C5A7',
+        'dark-ink': '#18221B',
+        'pure-white': '#FFFFFF',
+        'primary': '#173D2B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2ECD2',
+        'on-primary-container': '#002113',
+        'secondary': '#A7C957',
+        'on-secondary': '#151F00',
+        'secondary-container': '#DAFE85',
+        'on-secondary-container': '#263500',
+        'surface': '#F8F5EC',
+        'on-surface': '#18221B',
+        'surface-container-low': '#FEFCF8',
+        'surface-container': '#F4F1E8',
+        'surface-container-high': '#E5E2DA',
+        'surface-variant': '#D9C5A7',
+        'on-surface-variant': '#414843',
+        'outline': '#717973',
+        'outline-variant': '#C9C6BE',
+        'veg-indicator': '#294E3B',
+        'non-veg-indicator': '#93000A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'stat': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.0px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'stat-bold': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Desktop Navigation Shell -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop h-20 flex items-center justify-between gap-8">
+        <a href="../homepage-desktop/HomepageDesktop.html" class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3C7.5 3 4 6.8 4 11.5C4 16.2 7.5 21 12 21C16.5 21 20 16.2 20 11.5C20 6.8 16.5 3 12 3Z" stroke="currentColor" stroke-width="1.6"></path>
+              <path d="M12 7V17M12 12L15.5 9.5M12 14L8.5 11.5" stroke="#A7C957" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary leading-none">Healthy Chef</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tracking-widest uppercase">Janakpuri</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-8">
+          <a href="../homepage-desktop/HomepageDesktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">Home</a>
+          <a href="#menu" data-design-text-token="label-lg" class="font-label text-label-lg text-primary border-b-2 border-primary pb-0.5">Menu</a>
+          <a href="../homepage-desktop/HomepageDesktop.html#about" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">About Us</a>
+          <a href="../homepage-desktop/HomepageDesktop.html#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <a href="../shopping-bag-desktop/ShoppingBagDesktop.html" aria-label="Open Shopping Bag" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-pure-white border border-outline-variant/60 text-primary hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span id="menu-bag-count" class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-secondary text-on-secondary font-stat text-label-sm flex items-center justify-center tabular-nums">3</span>
+          </a>
+          <a href="../checkout-desktop/CheckoutDesktop.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-veg-indicator transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Order Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="menu" class="flex-1 py-section-sm">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop">
+        <!-- Menu Header + Search -->
+        <div class="flex items-end justify-between gap-8 mb-10">
+          <div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase tracking-widest mb-2">Healthy Chef Menu</p>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-primary">Find Your Fuel.</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant mt-2">Fresh flavors. Wholesome ingredients. Something delicious for every appetite.</p>
+          </div>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-96 shrink-0">
+            <span class="sr-only">Search food</span>
+            <div class="relative flex items-center">
+              <span class="absolute left-4 text-on-surface-variant pointer-events-none" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-md">search</span>
+              </span>
+              <input id="menu-search" type="search" placeholder="Search dishes, bowls, protein..." class="w-full pl-11 pr-4 py-3 rounded-full bg-pure-white border border-outline-variant text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            </div>
+          </label>
+        </div>
+
+        <!-- Horizontal Category Navigation -->
+        <div class="flex flex-wrap items-center gap-3 pb-8 border-b border-outline-variant/50 mb-10" id="category-filters">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-chip px-5 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change">All Items</button>
+          <button type="button" data-filter="veg" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Vegetarian</button>
+          <button type="button" data-filter="non-veg" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Non-Vegetarian</button>
+          <button type="button" data-filter="High Protein Meals" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">High Protein Meals</button>
+          <button type="button" data-filter="Power Bowls" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Power Bowls</button>
+          <button type="button" data-filter="Breakfast" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Breakfast</button>
+          <button type="button" data-filter="Salads" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Salads</button>
+          <button type="button" data-filter="Beverages" aria-pressed="false" class="filter-chip px-5 py-2.5 rounded-full border border-outline-variant bg-pure-white text-on-surface font-label text-label-md hover:border-primary transition-colors duration-state-change">Beverages</button>
+        </div>
+
+        <!-- Menu Items Grid -->
+        <div id="menu-grid" class="grid grid-cols-3 gap-8">
+          <!-- Item 1 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="non-veg" data-category="High Protein Meals" data-name="Grilled Chicken Breast Meal">
+            <img src="images/image_1.png" alt="Grilled Chicken Breast Meal" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-non-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-non-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Grilled Chicken Breast Meal</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹429</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Herb-marinated chicken breast grilled to perfection with roasted seasonal vegetables and quinoa.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">59g Protein • 520 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="non-veg" data-category="Power Bowls" data-name="Lean Chicken Quinoa Bowl">
+            <img src="images/image_2.png" alt="Lean Chicken Quinoa Bowl" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-non-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-non-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Lean Chicken Quinoa Bowl</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹399</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Tender lean chicken over tri-color quinoa, cucumber ribbons, cherry tomatoes, and citrus dressing.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">50g Protein • 363 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="Power Bowls" data-name="Avocado Paneer Nourish Bowl">
+            <img src="images/image_3.png" alt="Avocado Paneer Nourish Bowl" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Avocado Paneer Nourish Bowl</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹459</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Char-grilled paneer, creamy avocado fan, roasted sweet potato, and fresh baby greens.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">24g Protein • 553 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="High Protein Meals" data-name="Grilled Cottage Cheese Meal">
+            <img src="images/image_4.png" alt="Grilled Cottage Cheese Meal" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Grilled Cottage Cheese Meal</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹439</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Seared cottage cheese steaks with herb chimichurri and sauteed bell peppers.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">31g Protein • 510 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="non-veg" data-category="High Protein Meals" data-name="Jumbo Meal">
+            <img src="images/image_5.png" alt="Jumbo Meal" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-non-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-non-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Jumbo Meal</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹569</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Double grilled chicken breast, sweet potato mash, steamed broccoli, and fresh greens.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">63g Protein • 610 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="Breakfast" data-name="Avocado Toast">
+            <img src="images/image_6.png" alt="Avocado Toast" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Avocado Toast</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹379</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Artisanal sourdough topped with smashed avocado, poached egg, and toasted sesame seeds.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">22g Protein • 410 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 7 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="Power Bowls" data-name="Hummus Harvest Bowl">
+            <img src="images/image_7.png" alt="Hummus Harvest Bowl" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Hummus Harvest Bowl</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹399</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Creamy whipped hummus, roasted chickpeas, charred zucchini, and warm pita.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">29g Protein • 454 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 8 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="Salads" data-name="Garden Crunch Organic Salad">
+            <img src="images/image_8.png" alt="Garden Crunch Organic Salad" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Garden Crunch Organic Salad</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹329</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Crisp arugula, toasted walnuts, pomegranate, and house citrus vinaigrette.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">12g Protein • 290 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 9 -->
+          <article class="menu-item bg-pure-white rounded-md overflow-hidden border border-outline-variant/40 flex flex-col" data-diet="veg" data-category="Beverages" data-name="Green Vitality Smoothie">
+            <img src="images/image_9.png" alt="Green Vitality Smoothie" class="w-full h-56 object-cover">
+            <div class="p-6 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 border-2 border-veg-indicator flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-veg-indicator"></span></span>
+                    <h2 class="font-title text-title-lg text-primary">Green Vitality Smoothie</h2>
+                  </div>
+                  <span class="font-title text-title-md text-primary tabular-nums">₹249</span>
+                </div>
+                <p class="font-body text-body-sm text-on-surface-variant">Baby spinach, avocado, green apple, fresh mint, and chia seeds blended cold.</p>
+                <p class="font-stat text-stat-bold text-primary tabular-nums pt-1">8g Protein • 210 kcal</p>
+              </div>
+              <div class="pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-3">
+                <div class="inline-flex items-center border border-outline-variant rounded-full px-2 py-1 gap-3">
+                  <button type="button" class="qty-dec w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">−</button>
+                  <span class="qty-val font-stat text-stat-bold tabular-nums">1</span>
+                  <button type="button" class="qty-inc w-6 h-6 rounded-full hover:bg-surface-container text-primary font-bold">+</button>
+                </div>
+                <button type="button" class="add-btn flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-veg-indicator transition-colors duration-state-change">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-primary text-on-primary border-t border-pure-white/15">
+      <div class="max-w-7xl mx-auto px-page-margin-desktop py-12 flex items-center justify-between gap-8">
+        <div>
+          <span class="font-headline text-headline-md text-pure-white">Healthy Chef</span>
+          <p class="font-label text-label-md text-secondary">Health. Taste. Nutrition. • Janakpuri, New Delhi</p>
+        </div>
+        <p class="font-body text-body-sm text-primary-container tabular-nums">WhatsApp &amp; Phone: +91 9911666326</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var bagCount = 3;
+      var activeFilter = 'all';
+      var searchInput = document.getElementById('menu-search');
+      var items = document.querySelectorAll('.menu-item');
+      var chips = document.querySelectorAll('.filter-chip');
+
+      function applyFilters() {
+        var q = (searchInput.value || '').toLowerCase();
+        items.forEach(function (item) {
+          var name = item.getAttribute('data-name').toLowerCase();
+          var diet = item.getAttribute('data-diet');
+          var cat = item.getAttribute('data-category');
+          var matchesFilter = activeFilter === 'all' || diet === activeFilter || cat === activeFilter;
+          var matchesSearch = !q || name.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1;
+          item.hidden = !(matchesFilter && matchesSearch);
+        });
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-primary', 'text-on-primary');
+            c.classList.add('border', 'border-outline-variant', 'bg-pure-white', 'text-on-surface');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.add('bg-primary', 'text-on-primary');
+          chip.classList.remove('border', 'border-outline-variant', 'bg-pure-white', 'text-on-surface');
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      items.forEach(function (item) {
+        var qtyEl = item.querySelector('.qty-val');
+        item.querySelector('.qty-inc').addEventListener('click', function () {
+          qtyEl.textContent = String(Number(qtyEl.textContent) + 1);
+        });
+        item.querySelector('.qty-dec').addEventListener('click', function () {
+          var v = Number(qtyEl.textContent);
+          if (v > 1) qtyEl.textContent = String(v - 1);
+        });
+        item.querySelector('.add-btn').addEventListener('click', function () {
+          bagCount += Number(qtyEl.textContent);
+          document.getElementById('menu-bag-count').textContent = String(bagCount);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

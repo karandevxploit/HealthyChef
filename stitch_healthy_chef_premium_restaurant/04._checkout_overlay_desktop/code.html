@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Checkout Overlay — Healthy Chef</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#173D2B',
+        'fresh-lime-green': '#A7C957',
+        'warm-ivory': '#F8F5EC',
+        'organic-sand': '#D9C5A7',
+        'dark-ink': '#18221B',
+        'pure-white': '#FFFFFF',
+        'primary': '#173D2B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2ECD2',
+        'on-primary-container': '#002113',
+        'secondary': '#A7C957',
+        'on-secondary': '#151F00',
+        'secondary-container': '#DAFE85',
+        'on-secondary-container': '#263500',
+        'surface': '#F8F5EC',
+        'on-surface': '#18221B',
+        'surface-container-low': '#FEFCF8',
+        'surface-container': '#F4F1E8',
+        'surface-container-high': '#E5E2DA',
+        'surface-variant': '#D9C5A7',
+        'on-surface-variant': '#414843',
+        'outline': '#717973',
+        'outline-variant': '#C9C6BE',
+        'veg-indicator': '#294E3B',
+        'non-veg-indicator': '#93000A',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'stat': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.0px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'stat-bold': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-ink/50 text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex items-center justify-center p-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <section role="dialog" aria-labelledby="checkout-title" class="bg-surface rounded-md shadow-2xl border border-outline-variant/60 w-full max-w-5xl overflow-hidden flex flex-col">
+      <header class="px-8 py-6 bg-pure-white border-b border-outline-variant/60 flex items-center justify-between gap-4">
+        <div>
+          <h1 id="checkout-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary">Complete Your Order</h1>
+          <p class="font-body text-body-sm text-on-surface-variant">Direct WhatsApp ordering with Healthy Chef Janakpuri — no login required.</p>
+        </div>
+        <a href="../shopping-bag-desktop/ShoppingBagDesktop.html" aria-label="Close checkout" class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </a>
+      </header>
+
+      <div class="grid grid-cols-12 gap-8 p-8">
+        <!-- Left: Order Type & Customer Form -->
+        <div class="col-span-7 flex flex-col gap-6">
+          <!-- Order Type Toggle -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider">Order Type</span>
+            <div class="grid grid-cols-2 gap-3 p-1 bg-surface-container rounded-full border border-outline-variant/50">
+              <button type="button" id="btn-delivery" class="py-2.5 px-4 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change">Home Delivery</button>
+              <button type="button" id="btn-pickup" class="py-2.5 px-4 rounded-full text-on-surface font-label text-label-md hover:bg-pure-white transition-colors duration-state-change">Self Pickup</button>
+            </div>
+          </div>
+
+          <!-- Customer Details -->
+          <div class="grid grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Full Name</span>
+              <input id="f-name" type="text" placeholder="Aarav Sharma" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Mobile Number</span>
+              <input id="f-phone" type="tel" placeholder="+91 98XXXXXXXX" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+
+          <!-- Delivery Address Fields (Hidden on Self Pickup) -->
+          <div id="delivery-fields" class="grid grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">House or Flat Number</span>
+              <input id="f-house" type="text" placeholder="C2B/42, Second Floor" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Street or Building Name</span>
+              <input id="f-street" type="text" placeholder="Block C2B Lane" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Area or Locality</span>
+              <input id="f-area" type="text" placeholder="Janakpuri" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Landmark</span>
+              <input id="f-landmark" type="text" placeholder="Near Janakpuri District Centre" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">City</span>
+              <input id="f-city" type="text" value="New Delhi" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">PIN Code</span>
+              <input id="f-pin" type="text" value="110058" class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md tabular-nums focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Special Instructions</span>
+            <textarea id="f-notes" rows="2" placeholder="Less spicy, extra dressing on the side..." class="px-4 py-2.5 rounded-sm bg-pure-white border border-outline-variant text-body-md focus:outline-none focus:border-primary focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+        </div>
+
+        <!-- Right: Order Summary & WhatsApp Action -->
+        <div class="col-span-5 bg-pure-white rounded-md p-6 border border-outline-variant/50 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-primary">Order Summary</h2>
+            <div class="flex flex-col gap-3 pb-4 border-b border-outline-variant/50 text-body-sm">
+              <div class="flex justify-between gap-2">
+                <span>1 × Grilled Chicken Breast Meal</span>
+                <span class="font-stat tabular-nums">₹429</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span>1 × Lean Chicken Quinoa Bowl</span>
+                <span class="font-stat tabular-nums">₹399</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span>1 × Avocado Paneer Nourish Bowl</span>
+                <span class="font-stat tabular-nums">₹459</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5 text-body-sm">
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Subtotal</span>
+                <span class="tabular-nums">₹1,287</span>
+              </div>
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Applicable Taxes (5% GST)</span>
+                <span class="tabular-nums">₹64</span>
+              </div>
+              <div class="flex justify-between pt-2 text-primary font-title text-title-lg">
+                <span>Total Amount</span>
+                <span class="tabular-nums">₹1,351</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-sm bg-surface-container border border-outline-variant/50">
+              <p class="font-body text-body-sm text-primary">Payment instructions will be shared by Healthy Chef on WhatsApp after order confirmation.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <a id="wa-order-btn" href="https://wa.me/919911666326?text=Hello%20Healthy%20Chef%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="w-full py-3.5 px-6 rounded-full bg-primary text-on-primary font-label text-label-lg text-center hover:bg-veg-indicator transition-colors duration-state-change">
+              Place Order on WhatsApp
+            </a>
+            <p class="font-body text-label-sm text-on-surface-variant text-center">
+              Privacy Notice: Your name, contact number, and delivery address are shared directly with Healthy Chef (+91 9911666326) solely for order fulfillment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var orderType = 'Home Delivery';
+      var btnDelivery = document.getElementById('btn-delivery');
+      var btnPickup = document.getElementById('btn-pickup');
+      var deliveryFields = document.getElementById('delivery-fields');
+
+      btnDelivery.addEventListener('click', function () {
+        orderType = 'Home Delivery';
+        deliveryFields.hidden = false;
+        btnDelivery.classList.add('bg-primary', 'text-on-primary');
+        btnPickup.classList.remove('bg-primary', 'text-on-primary');
+      });
+
+      btnPickup.addEventListener('click', function () {
+        orderType = 'Self Pickup';
+        deliveryFields.hidden = true;
+        btnPickup.classList.add('bg-primary', 'text-on-primary');
+        btnDelivery.classList.remove('bg-primary', 'text-on-primary');
+      });
+
+      document.getElementById('wa-order-btn').addEventListener('click', function (e) {
+        var name = document.getElementById('f-name').value || 'Guest';
+        var phone = document.getElementById('f-phone').value || 'Not provided';
+        var notes = document.getElementById('f-notes').value || 'None';
+        var addr = orderType === 'Home Delivery'
+          ? [document.getElementById('f-house').value, document.getElementById('f-street').value, document.getElementById('f-area').value, document.getElementById('f-landmark').value, document.getElementById('f-city').value, document.getElementById('f-pin').value].filter(Boolean).join(', ')
+          : 'Self Pickup at Healthy Chef Janakpuri';
+        var msg = 'New Healthy Chef Order (' + orderType + ')%0A'
+          + 'Items: 1x Grilled Chicken Breast Meal, 1x Lean Chicken Quinoa Bowl, 1x Avocado Paneer Nourish Bowl%0A'
+          + 'Total: ₹1,351%0A'
+          + 'Name: ' + encodeURIComponent(name) + '%0A'
+          + 'Phone: ' + encodeURIComponent(phone) + '%0A'
+          + 'Address: ' + encodeURIComponent(addr) + '%0A'
+          + 'Instructions: ' + encodeURIComponent(notes);
+        e.currentTarget.href = 'https://wa.me/919911666326?text=' + msg;
+      });
+    })();
+  </script>
+
+
+</body></html>

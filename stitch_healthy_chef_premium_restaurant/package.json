@@ -1,0 +1,5 @@
+{
+ "name":"healthy-chef","private":true,
+ "scripts":{"build":"node images.cjs && node build.cjs","test":"node test.cjs"},
+ "devDependencies":{"tailwindcss":"4.3.5","jsdom":"26.1.0","sharp":"^0.34.3","playwright":"^1.55.0","gsap":"3.13.0"}
+}
